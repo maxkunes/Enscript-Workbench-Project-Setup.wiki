@@ -1,0 +1,1 @@
+Although I (https://github.com/maxkunes) am writing this tutorial, all of this information was obtained from Grim#1982 on discord.
