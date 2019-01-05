@@ -1,1 +1,1 @@
-Although I ([github profile link](https://github.com/maxkunes)) am writing this tutorial, all of this information was obtained from Grim#1982 on discord.
+Although I ([maxkunes](https://github.com/maxkunes)) am writing this tutorial, all of this information was obtained from Grim#1982 on discord.
