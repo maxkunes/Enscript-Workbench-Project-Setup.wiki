@@ -1,1 +1,1 @@
-content
+I'm going to establish some names we will use throughout the tutorial
