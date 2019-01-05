@@ -15,3 +15,4 @@
 10. On the left hand side, you will see any script modules it has loaded. By default it loads usually all of them but they are empty. Any paths that are correctly setup in the _WorkBench Project File_ will show in the respective module here.
 * ![Projects](https://i.imgur.com/Hqs7Dd2.png)
 11. Pressing F7 on your keyboard right now or Edit -> Compile Scripts will attempt to compile the scripts you have included from the _WorkBench Project File_. **Note any dependencies of your mod must be included in the _WorkBench Project File_ but we can be more loose on their placement. Aslong as they are in the _Workbench Source Directory_ and their PBO has been unpacked, it will find those files. If you want to debug any dependencies, they will have to be formatted exactly as we are formatting our mod.**
+12. The only real use of compiling your mod at the moment is to check for syntax errors without starting up the game or server. You do not have to compile your mod. 
