@@ -1,1 +1,1 @@
-Welcome to the Enscript-Workbench-Project-Setup wiki!
+Welcome to the Enscript-Workbench-Project-Setup wiki! Use the sidebar on the side of your page to follow the tutorial.
