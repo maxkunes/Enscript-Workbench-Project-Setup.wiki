@@ -1,1 +1,1 @@
-1. Create a folder where you will store your DayZ projects. I'm going to create this on a separate drive which is E:\\ on my computer, this drive **must** be formatted to NTFS.
+1. Create a folder where you will store your DayZ projects. I'm going to create this on a separate drive which is E:\\ on my computer, this drive **must** be formatted to _NTFS_.
