@@ -1,1 +1,1 @@
-I'm going to establish some names we will use throughout the tutorial
+1. Create a folder where you will store your DayZ projects.
